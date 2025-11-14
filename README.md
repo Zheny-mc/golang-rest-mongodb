@@ -1,4 +1,4 @@
-GoLang + MongoDB + Redis RESTful Application Starter
+GoLang + MongoDB + Rest
 ----------------------------------------------------
 
 Features
